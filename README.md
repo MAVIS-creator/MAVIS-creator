@@ -52,7 +52,6 @@ motto:        "Code is not just logic — it's art, power, and identity."
 
 | 🗂 Project | 💬 Description | 🏷️ Category / Stack | 🔗 Link |
 |---|---|---|---|
-| 🛡️ **VaultGuard 360** | Windows security & malware-remediation suite for file integrity verification, USB protection & system repair | Windows Security, Desktop Suite, C# / Python | [Repo](https://github.com/MAVIS-creator/PaintGuard) |
 | 🔗 **Blockchain Attendance** | Tamper-evident attendance system featuring SHA-256 hash chaining, device fingerprinting & geofence validation | Blockchain Security, Web3, PHP, MySQL | [Repo](https://github.com/MAVIS-creator/Blockchain-Based-Attendance-System) |
 | 🏫 **High Q Solid Academy** | Educational portal & platform streamlining learning management, student records & portal administration | Web Portal, Live Production Platform | [highqsolidacademy.com](https://highqsolidacademy.com) / [Private Repo](https://github.com/MAVIS-creator/HIGH-Q) |
 | 🎮 **Mavis Gaming Site** | Dynamic gaming platform with custom backend & admin panel | PHP, MySQL, CSS | [Repo](https://github.com/MAVIS-creator/mavis) |
