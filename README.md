@@ -1,15 +1,13 @@
 <div align="center">
 
 <!-- Typing SVG Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=F7D900&center=true&vCenter=true&width=950&lines=AKINTUNDE+DOLAPO+ELISHA+%E2%80%94+MAVIS+%2F+BK+%2F+Klyvex;Technical+Site+Director+%40+High+Q+Solid+Academy;Cybersecurity+Researcher+%7C+Systems+Architect;AI-Native+Developer+%7C+400L+LAUTECH;Building+Next-Gen+Software+%26+Security+Infrastructure+%F0%9F%94%A5)](https://klyvex-studios.tech)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=F7D900&center=true&vCenter=true&width=950&lines=AKINTUNDE+DOLAPO+ELISHA+%E2%80%94+MAVIS+%2F+BK;Technical+Site+Director+%40+High+Q+Solid+Academy;Cybersecurity+Researcher+%7C+Systems+Architect;AI-Native+Developer+%7C+400L+LAUTECH;Building+Next-Gen+Software+%26+Security+Infrastructure+%F0%9F%94%A5)](https://github.com/MAVIS-creator)
 
 <p align="center">
   <b>400L LAUTECH · Nigeria</b> &nbsp;|&nbsp; <b>Technical Site Director @ High Q Solid Academy</b> &nbsp;|&nbsp; <b>AI Systems Architect</b>
 </p>
 
 <!-- Badges & Social Links -->
-[![Website](https://img.shields.io/badge/Portfolio-klyvex--studios.tech-F7D900?style=for-the-badge&logo=googlechrome&logoColor=black)](https://klyvex-studios.tech)
-[![X / Twitter](https://img.shields.io/badge/X-@Klyvex-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Klyvex)
 [![GitHub](https://img.shields.io/badge/GitHub-MAVIS--creator-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MAVIS-creator)
 [![Email](https://img.shields.io/badge/Email-mavisenquires%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mavisenquires@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=MAVIS-creator&style=for-the-badge&color=F7D900&labelColor=0d1117)](https://github.com/MAVIS-creator)
@@ -22,7 +20,7 @@
 
 ```yaml
 name:         Akintunde Dolapo Elisha
-aliases:      MAVIS | BK | Klyvex
+aliases:      MAVIS | BK
 role:         Technical Site Director & Systems Architect
 institution:  Ladoke Akintola University of Technology (LAUTECH)
 level:        400 Level (Cybersecurity & Computer Science)
@@ -57,7 +55,6 @@ motto:        "Code is not just logic — it's art, power, and identity."
 | 🛡️ **VaultGuard 360** | Windows security & malware-remediation suite for file integrity verification, USB protection & system repair | Windows Security, Desktop Suite, C# / Python | [Repo](https://github.com/MAVIS-creator/PaintGuard) |
 | 🔗 **Blockchain Attendance** | Tamper-evident attendance system featuring SHA-256 hash chaining, device fingerprinting & geofence validation | Blockchain Security, Web3, PHP, MySQL | [Repo](https://github.com/MAVIS-creator/Blockchain-Based-Attendance-System) |
 | 🏫 **High Q Solid Academy** | Educational portal & platform streamlining learning management, student records & portal administration | Web Portal, Live Production Platform | [highqsolidacademy.com](https://highqsolidacademy.com) / [Private Repo](https://github.com/MAVIS-creator/HIGH-Q) |
-| 🎮 **QUANTYX** | AI Gaming Intelligence Platform exploring AI-assisted gaming, performance analysis & multi-model orchestration | AI Orchestration, Python, PHP *(In Dev)* | *Proprietary* |
 | 🎮 **Mavis Gaming Site** | Dynamic gaming platform with custom backend & admin panel | PHP, MySQL, CSS | [Repo](https://github.com/MAVIS-creator/mavis) |
 | 🔍 **Data Breach Tool** | Security research & breach analysis utility | Security, Python | [Repo](https://github.com/MAVIS-creator/DataBreachTool) |
 | 🔒 **Secure Login System** | Hashed authentication system built with Flask | Python, Flask, Security | [Repo](https://github.com/MAVIS-creator/secure-login) |
@@ -160,7 +157,6 @@ and system-level security architecture converge into intelligent next-gen platfo
 
 <div align="center">
 
-⚡ *Designed & Built by Akintunde Dolapo Elisha (MAVIS / BK / Klyvex)* ⚡  
-🌐 [klyvex-studios.tech](https://klyvex-studios.tech)
+⚡ *Designed & Built by Akintunde Dolapo Elisha (MAVIS / BK)* ⚡
 
 </div>
